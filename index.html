@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VanyaEthernet — разработка программ, парсеров и ботов">
+  <title>VanyaEthernet — разработчик C++ и Python</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="header">
+    <a class="logo" href="#home" aria-label="На главную">VE<span>.</span></a>
+    <nav class="nav" id="nav">
+      <a href="#about">Обо мне</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="header-cta" href="#contact">Написать мне</a>
+    <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="orb orb-one"></div>
+      <div class="orb orb-two"></div>
+
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> Доступен для новых проектов</p>
+        <h1>Пишу код,<br>который <em>работает.</em></h1>
+        <p class="hero-text">
+          Привет! Я VanyaEthernet — разработчик на C++ и Python.
+          Создаю полезные программы, парсеры и ботов для Discord и Telegram.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Связаться со мной <span>↗</span></a>
+          <a class="button button-ghost" href="#about">Узнать обо мне</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait-card tilt">
+          <!-- Замените src на путь к своему портрету -->
+          <img src="profile.png" alt="Фото VanyaEthernet">
+          <div class="portrait-label">
+            <span>Москва, Россия</span>
+            <span>2026</span>
+          </div>
+        </div>
+        <div class="floating-note">Код<br>с характером ✦</div>
+      </div>
+
+      <a class="scroll-hint" href="#about"><span></span> Листайте вниз</a>
+    </section>
+
+    <section class="marquee" aria-label="Направления работы">
+      <div class="marquee-track">
+        <span>C++</span><b>✦</b><span>Python</span><b>✦</b>
+        <span>Парсеры</span><b>✦</b><span>Discord & Telegram боты</span><b>✦</b>
+        <span>C++</span><b>✦</b><span>Python</span><b>✦</b>
+        <span>Парсеры</span><b>✦</b><span>Discord & Telegram боты</span><b>✦</b>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading reveal">
+        <p class="section-number">01 / Обо мне</p>
+        <h2>Разработка под<br>ваши задачи.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="lead">Превращаю идеи и рутинные процессы в удобные программные решения.</p>
+          <p>Пишу программы на C++ и Python, создаю парсеры для сбора и обработки нужных вам данных.</p>
+          <p>Разрабатываю ботов для Discord и Telegram: автоматизация, команды, уведомления, интеграции и другие функции под конкретную задачу.</p>
+        </div>
+        <div class="stats">
+          <div class="stat-card reveal"><strong class="skill-name">C++</strong><span>разработка программ</span></div>
+          <div class="stat-card reveal"><strong class="skill-name">Python</strong><span>скрипты и автоматизация</span></div>
+          <div class="stat-card reveal"><strong class="skill-name">Bots</strong><span>Discord и Telegram</span></div>
+          <div class="stat-card accent reveal"><strong class="skill-name">Data</strong><span>парсеры под ваши нужды</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-inner reveal">
+        <p class="section-number">02 / Контакты</p>
+        <p class="contact-kicker">Есть идея?</p>
+        <h2>Давайте создадим<br><em>что-то классное.</em></h2>
+        <div class="socials">
+          <a href="https://t.me/nocomexploit" target="_blank" rel="noopener noreferrer" aria-label="Telegram">Telegram ↗</a>
+        </div>
+      </div>
+      <div class="contact-orb"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> VanyaEthernet</p>
+    <p>Сделано с вниманием к деталям</p>
+    <a href="#home">Наверх ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
